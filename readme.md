@@ -32,14 +32,16 @@ ecommerce_sales_insights/
 
 
 ---
+## 📊 Sample Insights
+- Monthly sales growth over time
+- Country-wise revenue distribution
+- Top 10 products by sales volume
+
 
 ## ⚙️ How to Run
 ```bash
 pip install -r requirements.txt
 streamlit run dashboard/app.py
 
+---
 
-## 📊 Sample Insights
-- Monthly sales growth over time
-- Country-wise revenue distribution
-- Top 10 products by sales volume
